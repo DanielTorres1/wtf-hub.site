@@ -35,21 +35,7 @@ bash instalar.sh
 cd ..
 
 
-git clone https://DanielTorres1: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@github.com/DanielTorres1/webgo.git
-cd webgo
-bash instalar.sh
-cd ..
 
-git clone https://DanielTorres1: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@github.com/DanielTorres1/Webtester.git
-cd Webtester
-bash instalar.sh
-cd ..
-
-
-git clone https://DanielTorres1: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@github.com/DanielTorres1/PassSuite.git
-cd PassSuite
-bash instalar.sh
-cd ..
 
 git clone https://DanielTorres1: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@github.com/DanielTorres1/ADtester.git
 cd ADtester
