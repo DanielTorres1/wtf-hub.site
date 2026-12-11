@@ -29,7 +29,7 @@ rm /etc/apt/keyrings/docker.gpg 2>/dev/null
 
 sudo apt install -y openssl libssl-dev git
 
-git clone https://DanielTorres1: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@github.com/DanielTorres1/lanscanner.git
+git clone https://DanielTorres1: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@github.com/DanielTorres1/lanscanner.git
 cd lanscanner
 bash instalar.sh
 cd ..
@@ -37,7 +37,7 @@ cd ..
 
 
 
-git clone https://DanielTorres1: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@github.com/DanielTorres1/ADtester.git
+git clone https://DanielTorres1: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@github.com/DanielTorres1/ADtester.git
 cd ADtester
 bash instalar.sh
 cd ..
